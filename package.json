@@ -1,0 +1,61 @@
+{
+  "name": "@infobeans/design-system",
+  "version": "0.15.6",
+  "private": true,
+  "description": "React + TypeScript component library built from the InfoBeans Figma design system",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./fonts.css": "./dist/fonts.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "dev": "storybook dev -p 6006",
+    "build": "vite build && tsc -p tsconfig.build.json && cp src/styles/fonts.css dist/fonts.css",
+    "build-storybook": "storybook build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepare": "npm run build",
+    "check": "npm run typecheck && npm test && npm run build && npm run build-storybook"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "@fontsource/lexend": "^5.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^11.0.5",
+    "@storybook/addon-docs": "^11.0.5",
+    "@storybook/react-vite": "^11.0.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "jsdom": "^31.3.0",
+    "playwright": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

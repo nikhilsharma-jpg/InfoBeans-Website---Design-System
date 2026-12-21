@@ -1,0 +1,2 @@
+{ "extends": "./tsconfig.json", "compilerOptions": { "noEmit": false, "declaration": true, "emitDeclarationOnly": true, "rootDir": "src", "outDir": "dist/types" },
+  "include": ["src/index.ts", "src/globals.d.ts"], "exclude": ["src/**/*.test.tsx", "src/**/*.stories.tsx"] }
