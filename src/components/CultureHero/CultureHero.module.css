@@ -1,0 +1,15 @@
+.root{container-type:inline-size;width:100%;overflow:hidden;background:var(--background-primary);color:var(--text-primary);font-family:var(--font-family)}
+.frame{position:relative;aspect-ratio:1728/995;overflow:hidden}
+.title{position:absolute;left:25.4%;top:9.95cqw;width:49.2%;margin:0;text-align:center;font:var(--font-weight-light) clamp(24px,2.78cqw,48px)/1.084 var(--font-family);letter-spacing:-.04em}
+.title em{font-style:normal;color:var(--color-red-brand)}
+.card{position:absolute;left:calc(var(--x) / 17.28 * 1cqw);top:calc(var(--y) / 17.28 * 1cqw);width:18.52cqw;height:23.15cqw;display:grid;place-items:center;overflow:hidden;background:var(--background-secondary);transform-origin:0 0;transform:rotate(var(--r))}
+.card>*{width:100%;height:100%;object-fit:cover}
+/* 390px frame: centred title, one card in the middle and the next one peeking in */
+@container (max-width:640px){
+.frame{aspect-ratio:390/693}
+.title{left:20px;right:20px;top:80px;width:auto;font:var(--font-weight-regular) 32px/48px var(--font-family);letter-spacing:0}
+.card{display:none}
+.card[data-phone]{display:grid;width:44.6cqw;height:55.9cqw;top:86cqw}
+.card[data-phone=middle]{left:27.2cqw;transform:rotate(.5deg)}
+.card[data-phone=next]{left:84cqw;top:100cqw;transform:rotate(24deg)}
+}

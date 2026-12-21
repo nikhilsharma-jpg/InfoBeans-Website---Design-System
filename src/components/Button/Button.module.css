@@ -1,0 +1,33 @@
+.root{--n:var(--button-notch);--bg:transparent;position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:var(--space-24);height:var(--button-height);padding:0 var(--space-24);border:0;background:none;cursor:pointer;font:var(--font-weight-medium) 16px/26px var(--font-family);text-transform:uppercase;white-space:nowrap}
+.root::before,.root::after{content:'';position:absolute;inset:0;z-index:-1;background:var(--bg);clip-path:polygon(0 var(--n),var(--n) 0,100% 0,100% calc(100% - var(--n)),calc(100% - var(--n)) 100%,0 100%)}
+.root::after{z-index:-2;background:var(--button-shadow-color);transform:translate(var(--button-shadow-offset),var(--button-shadow-offset));visibility:hidden}
+.withIcon{padding:0 17px}
+.iconOnly{width:var(--button-height);padding:0}
+.primary{--bg:var(--fills-brand);color:var(--text-invert)}
+.primary.iconOnly{color:var(--color-gray-mist)}
+.primaryLight{--bg:var(--background-primary);color:var(--text-secondary)}
+.secondary{--bg:var(--fills-brand);color:var(--text-action)}
+/* 1px notched outline with transparent centre */
+.secondary::before,.secondary::after{clip-path:polygon(evenodd,0 var(--n),var(--n) 0,100% 0,100% calc(100% - var(--n)),calc(100% - var(--n)) 100%,0 100%,0 var(--n),1px calc(var(--n) + .41px),1px calc(100% - 1px),calc(100% - var(--n) - .41px) calc(100% - 1px),calc(100% - 1px) calc(100% - var(--n) - .41px),calc(100% - 1px) 1px,calc(var(--n) + .41px) 1px,1px calc(var(--n) + .41px))}
+.tertiary{color:var(--text-action)}
+.tertiary.withIcon{padding:0 2px}
+.tertiary .label{text-decoration:underline;text-underline-offset:3px}
+
+.primary:hover::after,.secondary:hover::after,.primaryLight:hover::after,.primary[data-force=hover]::after,.secondary[data-force=hover]::after,.primaryLight[data-force=hover]::after{visibility:visible}
+.tertiary:not(.withIcon):hover,.tertiary:not(.withIcon)[data-force=hover]{--bg:var(--background-invert)}
+
+.primary:active,.primary[data-force=pressed]{--bg:var(--color-red-dark)}
+.secondary:active,.secondary[data-force=pressed]{--bg:var(--color-red-dark);color:var(--color-red-dark)}
+.tertiary:active,.tertiary[data-force=pressed]{color:var(--color-red-dark)}
+.primaryLight:active,.primaryLight[data-force=pressed]{--bg:var(--background-secondary)}
+.root:active::after,.root[data-force=pressed]::after{visibility:hidden}
+
+.root:disabled{cursor:not-allowed}
+.primary:disabled,.primaryLight:disabled{--bg:var(--fills-disabled);color:var(--text-invert)}
+.secondary:disabled{--bg:var(--fills-disabled);color:var(--text-disabled)}
+.secondary.iconOnly:disabled{color:var(--color-gray-mist)}
+.tertiary:disabled{color:var(--text-disabled)}
+.tertiary.withIcon:disabled{gap:var(--space-8);padding:0 10px}
+.root:disabled::after{visibility:hidden}
+/* Proposed: Figma defines no focus state for Button */
+.root:focus-visible{outline:2px solid var(--fills-primary);outline-offset:6px}

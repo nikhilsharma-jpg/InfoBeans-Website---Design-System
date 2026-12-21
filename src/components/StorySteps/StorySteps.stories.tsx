@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Button } from '../Button/Button';
+import { StorySteps } from './StorySteps';
+const pic = <div style={{ background: 'linear-gradient(135deg,#a7a7b0,#676775)', width: '100%', height: '100%', minHeight: 200 }} />;
+const meta: Meta<typeof StorySteps> = { title: 'Foundation/StorySteps', component: StorySteps, args: { statement: 'We aim to make the world around us better through sustainable innovations, green initiatives, and services to our communities.', action: <Button withIcon>Learn more</Button>, steps: [{ title: 'The Joy of Donating Blood', description: 'We believe the gift of blood is the gift of life.', image: pic }, { title: 'Green initiatives', description: 'A second card stacks over the first.', image: pic }] }, parameters: { layout: 'fullscreen' } };
+export default meta;
+export const Default: StoryObj<typeof StorySteps> = {};
+export const StepOne: StoryObj<typeof StorySteps> = { args: { step: 1 } };
+export const StepTwo: StoryObj<typeof StorySteps> = { args: { step: 2 } };
+export const StepThree: StoryObj<typeof StorySteps> = { args: { step: 3 } };

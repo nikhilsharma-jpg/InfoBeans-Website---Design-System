@@ -1,0 +1,6 @@
+.root{box-sizing:border-box;display:flex;align-items:center;gap:var(--space-12);width:397px;max-width:100%;height:50px;padding:0 var(--space-16);border-bottom:1px solid var(--border-primary);color:var(--color-gray-deep)}
+.input{flex:1;min-width:0;border:0;outline:0;background:none;font:var(--font-weight-light) 18px/30px var(--font-family);color:var(--color-gray-dark)}
+.input::placeholder{color:var(--text-secondary);opacity:1}
+.input:focus{font:var(--font-weight-extralight) 32px/38px var(--font-family);letter-spacing:-.04em}
+.input:focus::placeholder{color:transparent}
+.root:has(:focus-visible){outline:2px solid var(--fills-primary);outline-offset:2px}

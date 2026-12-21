@@ -1,0 +1,45 @@
+:root {
+  /* Semantic */
+  --text-primary: var(--color-gray-charcoal);
+  --text-secondary: var(--color-gray-medium);
+  --text-disabled: var(--color-gray-light);
+  --text-invert: var(--color-gray-white);
+  --text-action: var(--color-red-brand);
+  --text-action-disabled: var(--color-red-peach);
+  --text-success: var(--color-green-dark);
+  --text-error: var(--color-red-brand);
+  --text-warning: var(--color-cream-dark);
+  --text-success-green: var(--color-green-mist);
+  --icons-primary: var(--color-gray-charcoal);
+  --icons-secondary: var(--color-gray-medium);
+  --icons-disabled: var(--color-gray-light);
+  --icons-invert: var(--color-gray-white);
+  --icons-action: var(--color-red-brand);
+  --icons-action-disabled: var(--color-red-peach);
+  --icons-success: var(--color-green-dark);
+  --icons-error: var(--color-red-brand);
+  --icons-warning: var(--color-cream-dark);
+  --fills-primary: var(--color-gray-charcoal);
+  --fills-secondary: var(--color-gray-medium);
+  --fills-disabled: var(--color-gray-light);
+  --fills-invert: var(--color-gray-white);
+  --fills-brand: var(--color-red-brand);
+  --fills-brand-light: var(--color-red-peach);
+  --fills-success: var(--color-green-dark);
+  --fills-error: var(--color-red-brand);
+  --fills-warning: var(--color-cream-dark);
+  --border-primary: var(--color-gray-medium);
+  --border-secondary: var(--color-gray-light);
+  --border-tertiary: var(--color-gray-mist);
+  --background-primary: var(--color-cream-mist);
+  --background-secondary: var(--color-cream-light);
+  --background-tertiary: var(--color-gray-mist);
+  --background-invert: var(--color-gray-white);
+  --background-success: var(--color-green-mist);
+  --background-error: var(--color-red-peach);
+  --background-warning: var(--color-cream-light);
+
+  /* Gradient paint styles (stop positions from Figma; angle assumed) */
+  --gradient-text: linear-gradient(90deg, #284cba 0%, #ea1b3d 100%);
+  --gradient-bg: linear-gradient(180deg, #000000 0%, #1b41a1 25%, #7d368d 56%, #d94a83 100%);
+}

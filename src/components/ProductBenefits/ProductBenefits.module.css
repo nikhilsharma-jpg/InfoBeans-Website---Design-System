@@ -1,0 +1,5 @@
+.root{background:var(--color-cream-mist);color:var(--text-primary);font-family:var(--font-family)}
+.inner{box-sizing:border-box;max-width:1274px;margin:0 auto;padding:var(--space-64) 20px}
+.eyebrow{margin:0 0 var(--space-16);color:var(--color-red-brand);font:var(--font-weight-medium) 14px/22px var(--font-family);letter-spacing:.1em;text-transform:uppercase}
+.title{margin:0 0 var(--space-48);font:var(--font-weight-light) 28px/40px var(--font-family)}
+@media (min-width:900px){.title{font-size:48px;line-height:64px}}

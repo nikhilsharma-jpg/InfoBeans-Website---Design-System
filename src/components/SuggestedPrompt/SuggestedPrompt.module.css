@@ -1,0 +1,3 @@
+.root{max-width:100%;min-height:40px;padding:var(--space-8) var(--space-16);border:0;background:var(--color-gray-dark);color:var(--color-gray-white);cursor:pointer;text-align:left;font:var(--font-weight-light) 14px/22px var(--font-family)}
+.root:hover,.root[data-force=hover]{background:var(--color-gray-medium)}
+.root:focus-visible{outline:2px solid var(--fills-primary);outline-offset:3px}

@@ -1,0 +1,6 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ResearchSequence } from './ResearchSequence';
+const meta: Meta<typeof ResearchSequence> = { title: 'CaseStudy/ResearchSequence', component: ResearchSequence, args: { lead: 'The', accent: 'Discovery', title: 'Before the Design', findings: [{ title: 'ServiceNow Experience Audit', points: ['Reviewed the existing HRSD portal, dashboard, request flows, and knowledge journeys'], outcome: 'We found fragmented entry points.' }, { title: 'Workflow & Request Journey Mapping', points: ['Traced how a request moved from employee action to resolution'], outcome: 'The team could clearly see which workflows created the most friction.' }] }, parameters: { layout: 'fullscreen' } };
+export default meta;
+export const Discovery: StoryObj<typeof ResearchSequence> = {};
+export const BeanTrail: StoryObj<typeof ResearchSequence> = { args: { lead: '', accent: 'Capable', title: 'enough to matter, native enough to keep', findings: [{ title: 'Core Capabilities of BeanTrail', pointsTitle: '', points: ['Unlimited field history tracking', 'Forever retention of audit data'], outcomeTitle: 'In Practice', outcome: 'BeanTrail adapts to your needs while keeping your data transparent, secure, and reliable.' }] } };

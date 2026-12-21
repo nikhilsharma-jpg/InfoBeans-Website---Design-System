@@ -1,0 +1,7 @@
+.root{position:relative;display:flex;flex-direction:column;gap:14px;width:262px;max-width:100%;margin:0;padding:0;list-style:none;font-family:var(--font-family)}
+.button{display:flex;align-items:center;gap:var(--space-16);min-height:34px;padding:0;border:0;background:none;color:var(--color-gray-light);font:var(--font-weight-light) 16px/26px var(--font-family);text-align:left}
+button.button{cursor:pointer}
+button.button:focus-visible{outline:2px solid var(--fills-primary);outline-offset:3px}
+.item[aria-current] .number{color:var(--color-red-brand)}
+.label{font:var(--font-weight-light) 20px/34px var(--font-family);color:var(--color-gray-deep)}
+.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

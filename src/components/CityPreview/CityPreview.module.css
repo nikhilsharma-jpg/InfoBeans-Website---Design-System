@@ -1,0 +1,9 @@
+.root{display:flex;flex-direction:column;justify-content:flex-end;gap:var(--space-16);width:320px;max-width:100%;margin:0;color:var(--color-red-brand);font-family:var(--font-family);transition:width .3s ease}
+.name{font:var(--font-weight-medium) 24px/34px var(--font-family);text-transform:uppercase;opacity:0}
+.image{aspect-ratio:320/221;overflow:hidden;background:var(--background-secondary)}
+.image>*{width:100%;height:100%;object-fit:cover}
+.expanded,.root:hover,.root:focus-visible{width:404px}
+.expanded .name,.root:hover .name,.root:focus-visible .name{opacity:1}
+.expanded .image,.root:hover .image,.root:focus-visible .image{aspect-ratio:404/287}
+.root:focus-visible{outline:2px solid var(--fills-primary);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.root{transition:none}}

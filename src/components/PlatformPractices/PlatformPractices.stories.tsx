@@ -1,0 +1,12 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { PlatformPractices } from './PlatformPractices';
+const body = <><p>You cannot improve what you cannot measure. The new Insights dashboard gives you a complete picture of how your automation is performing.</p><p>We also shipped automation suggestions, a feature that analyses your ticket patterns and recommends the next best workflows to automate.</p></>;
+const meta: Meta<typeof PlatformPractices> = { title: 'Sections/PlatformPractices', component: PlatformPractices, parameters: { layout: 'fullscreen' }, args: { title: <>Different practices. <em>One delivery rhythm.</em></>, items: [1, 2, 3, 4].map((n) => ({ title: `Enterprise Platforms ${n}`, body })) } };
+export default meta;
+export const Default: StoryObj<typeof PlatformPractices> = {};
+export const ActiveCard1: StoryObj<typeof PlatformPractices> = { args: { activeCard: 1 } };
+export const ActiveCard2: StoryObj<typeof PlatformPractices> = { args: { activeCard: 2 } };
+export const ActiveCard3: StoryObj<typeof PlatformPractices> = { args: { activeCard: 3 } };
+export const ActiveCard4: StoryObj<typeof PlatformPractices> = { args: { activeCard: 4 } };
+export const ActiveCard5: StoryObj<typeof PlatformPractices> = { args: { activeCard: 5 } };
+export const Stacked: StoryObj<typeof PlatformPractices> = { args: { stack: true } };

@@ -1,0 +1,4 @@
+.root{color:var(--color-cream-light)}
+.root[data-twinkle]{animation:twinkle 1.6s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.25;transform:scale(.7)}}
+@media (prefers-reduced-motion:reduce){.root[data-twinkle]{animation:none}}

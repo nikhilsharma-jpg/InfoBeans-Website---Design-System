@@ -1,0 +1,7 @@
+:root {
+  /* Component: not variables in Figma, taken from component layers */
+  --button-height: 48px;
+  --button-notch: 10px;
+  --button-shadow-color: var(--color-red-peach);
+  --button-shadow-offset: 4px;
+}

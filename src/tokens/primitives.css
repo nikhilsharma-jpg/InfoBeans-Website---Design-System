@@ -1,0 +1,71 @@
+:root {
+  /* Primitive: colour */
+  --color-red-peach: #ffd0d8;
+  --color-red-desire: #eb4c5e;
+  --color-red-brand: #ea1b3d;
+  --color-red-dark: #aa142d;
+  --color-red-deep: #7c2235;
+  --color-cream-mist: #fff9ed;
+  --color-cream-light: #ffefd1;
+  --color-cream-base: #ecb547;
+  --color-cream-dark: #bf8208;
+  --color-cream-deep: #8c681f;
+  --color-green-mist: #edfff5;
+  --color-green-light: #abf5ce;
+  --color-green-base: #0fa958;
+  --color-green-dark: #0d8244;
+  --color-gray-white: #ffffff;
+  --color-gray-mist: #e6e6ed;
+  --color-gray-light: #a7a7b0;
+  --color-gray-medium: #676775;
+  --color-gray-charcoal: #373742;
+  --color-gray-dark: #2f2f39;
+  --color-gray-darker: #0b1415;
+  --color-gray-deep: #000000;
+
+  /* Primitive: space, size */
+  --space-0: 0px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-56: 56px;
+  --space-64: 64px;
+  --space-72: 72px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --space-112: 112px;
+  --size-0: 0px;
+  --size-8: 8px;
+  --size-16: 16px;
+  --size-24: 24px;
+  --size-32: 32px;
+  --size-40: 40px;
+  --size-48: 48px;
+  --size-56: 56px;
+  --size-64: 64px;
+  --size-72: 72px;
+  --size-80: 80px;
+  --size-96: 96px;
+  --size-112: 112px;
+
+  /* Unnamed Figma number variables 0-10 (purpose not stated in Figma) */
+  --number-0: 0px;
+  --number-2: 2px;
+  --number-4: 4px;
+  --number-6: 6px;
+  --number-8: 8px;
+  --number-10: 10px;
+
+  /* Font */
+  --font-family: 'Lexend', sans-serif;
+  --font-weight-extralight: 200;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+}

@@ -1,0 +1,17 @@
+.root{position:relative;display:grid;grid-template-columns:minmax(0,686fr) 96px minmax(0,519fr);align-items:start;box-sizing:border-box;width:1301px;max-width:100%;min-height:170px;background:var(--background-primary);font-family:var(--font-family)}
+/* Figma rule lines: a 2px line with a gradient accent, 4px from the top */
+.root::before,.root::after{content:'';position:absolute;top:4px;height:2px}
+.withDescription::before{left:2px;right:2px;background:var(--border-secondary)}
+.withDescription::after{left:56.96%;width:29.67%;background:linear-gradient(90deg,var(--color-gray-light) 0%,var(--color-red-peach) 22%,var(--color-red-brand) 50%,var(--color-red-peach) 87%,var(--color-gray-light) 100%)}
+.titleOnly::before{left:59.34%;right:0;background:var(--border-tertiary)}
+.titleOnly::after{left:67.64%;width:12px;background:linear-gradient(90deg,var(--color-gray-mist) 0%,var(--color-red-peach) 22%,var(--color-red-brand) 50%,var(--color-red-peach) 87%,var(--color-gray-mist) 100%)}
+.description{grid-column:1;grid-row:1;margin:0;padding-top:33px;font:var(--font-weight-light) 20px/34px var(--font-family);color:var(--text-primary)}
+.index{grid-column:2;grid-row:1;justify-self:start;padding:31px 0 0 32px;font:var(--font-weight-light) 18px/30px var(--font-family);color:var(--text-action)}
+.title{grid-column:3;grid-row:1;margin:0;padding-top:27px;font:var(--font-weight-regular) 40px/44px var(--font-family);letter-spacing:-.04em;color:var(--color-gray-deep)}
+/* No small-screen variant in Figma; stacking is our choice */
+@media (max-width:900px){
+.root{display:flex;flex-direction:column;gap:var(--space-16);padding-top:27px}
+.index,.title,.description{padding:0}
+.index{order:1}.title{order:2}.description{order:3}
+.root::before{left:0;right:0}.root::after{left:0;width:30%}
+}

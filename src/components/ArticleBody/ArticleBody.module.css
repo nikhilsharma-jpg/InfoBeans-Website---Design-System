@@ -1,0 +1,10 @@
+.root{max-width:1135px;color:var(--text-primary);font:var(--font-weight-light) 18px/30px var(--font-family)}
+.root h2,.root h3{margin:var(--space-48) 0 var(--space-24);font-weight:var(--font-weight-light)}
+.root h2{font-size:28px;line-height:40px}
+.root h3{font-size:22px;line-height:32px}
+.root>:first-child{margin-top:0}
+.root p,.root ul,.root ol{margin:0 0 var(--space-24)}
+.root img{max-width:100%;height:auto}
+.root ul,.root ol{padding-left:var(--space-24)}
+.root a{color:var(--color-red-dark);text-decoration:underline}
+@media (min-width:900px){.root{font-size:20px;line-height:34px}.root h2{font-size:40px;line-height:56px}.root h3{font-size:28px;line-height:40px}}

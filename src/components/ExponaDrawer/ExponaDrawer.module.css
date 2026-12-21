@@ -1,0 +1,8 @@
+.root{--rail:var(--fills-primary);--right:10.7%;--tab:218px;display:flex;align-items:flex-start;width:100%;
+  /* 12px rail drawn once behind the tab; blue peaks at the tab's left edge and red at its right edge. */
+  background:linear-gradient(to right,var(--rail) calc(100% - var(--right) - var(--tab) - 6.5%),#284cba calc(100% - var(--right) - var(--tab)),var(--color-red-brand) calc(100% - var(--right)),var(--rail) calc(100% - var(--right) + 6.6%)) 0 1px/100% 12px no-repeat}
+.left{flex:1}
+.right{width:var(--right)}
+.tab{flex:none}
+.darker{--rail:var(--color-gray-darker)}
+.compact{--right:59px;--tab:99px;background-image:linear-gradient(to right,var(--rail) 15%,#284cba 44%,var(--color-red-brand) 98%,var(--rail) 127%)}

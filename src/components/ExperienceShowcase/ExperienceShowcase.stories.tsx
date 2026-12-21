@@ -1,0 +1,11 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ExperienceShowcase } from './ExperienceShowcase';
+const pic = <div style={{ background: 'linear-gradient(135deg,#e6e6ed,#a7a7b0)', width: '100%', aspectRatio: '16/10' }} />;
+const meta: Meta<typeof ExperienceShowcase> = { title: 'CaseStudy/ExperienceShowcase', component: ExperienceShowcase, args: { intro: 'From 14 screens to just one.', items: [{ title: 'From 14 screens to just one.', description: 'The dashboard brought together requests, approvals, tasks, and knowledge into one guided experience instead of scattered entry points.', metric: '32% reduction in support dependency', image: pic }, { title: 'From asking around to raising requests directly.', description: 'Forms became simpler, guidance became clearer.', metric: '41% faster in support dependency', image: pic }, { title: 'Legacy portal like never seen before.', description: 'The experience was redesigned to feel cleaner, more consistent, and visually aligned with the organisation’s brand and culture.', metric: '38% higher self-service adoption', image: pic }] }, parameters: { layout: 'fullscreen' } };
+export default meta;
+export const Default: StoryObj<typeof ExperienceShowcase> = {};
+export const TitleReveal: StoryObj<typeof ExperienceShowcase> = { args: { stage: 1 } };
+export const DashboardTitle: StoryObj<typeof ExperienceShowcase> = { args: { stage: 2 } };
+export const UnifiedDashboard: StoryObj<typeof ExperienceShowcase> = { args: { stage: 3 } };
+export const GuidedRequests: StoryObj<typeof ExperienceShowcase> = { args: { stage: 4 } };
+export const PortalRedesign: StoryObj<typeof ExperienceShowcase> = { args: { stage: 5 } };

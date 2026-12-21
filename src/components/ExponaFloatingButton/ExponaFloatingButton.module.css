@@ -1,0 +1,6 @@
+.root{display:inline-flex;align-items:center;box-sizing:content-box;height:40px;padding:2px;border:0;background:var(--color-gray-white);box-shadow:0 0 0 1px var(--color-gray-mist),0 4px 12px rgb(0 0 0 / .12);cursor:pointer;font-family:var(--font-family)}
+.label{max-width:0;overflow:hidden;white-space:nowrap;color:var(--text-primary);font:var(--font-weight-medium) 14px/22px var(--font-family);text-transform:uppercase;transition:max-width .2s ease,padding .2s ease}
+.root[data-expanded] .label,.root:hover .label,.root:focus-visible .label{max-width:160px;padding:0 var(--space-12)}
+.mark{flex:none}
+.root:focus-visible{outline:2px solid var(--fills-primary);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.label{transition:none}}

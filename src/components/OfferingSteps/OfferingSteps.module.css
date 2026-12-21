@@ -1,0 +1,25 @@
+.root{container-type:inline-size;width:100%;padding-bottom:var(--space-64);background:var(--background-primary);color:var(--text-primary);font-family:var(--font-family)}
+.title{margin:0;padding:var(--space-48) 20px var(--space-40);font:var(--font-weight-light) 32px/38px var(--font-family);letter-spacing:-.04em}
+.title em{font-style:normal;color:var(--color-red-brand)}
+.track{height:1px;background:var(--color-red-peach)}
+.fill{display:block;width:calc(var(--p) * 100%);height:1px;background:var(--gradient-text)}
+.body{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-24);padding:var(--space-32) 20px var(--space-48)}
+.count{margin:0;font:var(--font-weight-light) 20px/34px var(--font-family);color:var(--text-secondary)}
+.details{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-24);min-width:0}
+.heading{margin:0;font:var(--font-weight-light) 24px/34px var(--font-family);color:var(--color-gray-deep)}
+.block{display:flex;flex-direction:column;gap:var(--space-16)}
+.lead,.label{margin:0;font:var(--font-weight-regular) 16px/26px var(--font-family);color:var(--color-gray-dark)}
+.text,.items{margin:0;font:var(--font-weight-light) 16px/26px var(--font-family);color:var(--text-secondary)}
+.items{padding-left:var(--space-16);list-style:disc}
+.outcome{align-self:stretch;display:flex;flex-direction:column;gap:var(--space-24);padding:var(--space-24);background:var(--background-secondary);border:.5px solid var(--color-gray-medium);box-shadow:3px 3px 0 var(--color-red-peach)}
+.link{text-decoration:none;display:inline-flex;align-items:center;gap:var(--space-16);font:var(--font-weight-medium) 16px/26px var(--font-family);text-transform:uppercase;color:var(--text-action)}
+.link span{text-decoration:underline;text-underline-offset:4px}
+.link:hover{text-decoration:none}
+.link:focus-visible{outline:2px solid var(--fills-primary);outline-offset:3px}
+@container (min-width:900px){
+.title{padding:var(--space-80) var(--space-80) var(--space-96);font:var(--font-weight-light) 48px/52px var(--font-family)}
+.body{grid-template-columns:minmax(0,598fr) minmax(0,842fr);gap:0;padding:var(--space-48) 12% var(--space-64) 4.7%}
+.count,.heading{font-size:28px;line-height:38px}
+.details{gap:var(--space-32);max-width:842px}
+.lead,.label,.text,.items{font-size:20px;line-height:28px}
+}

@@ -1,0 +1,11 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { Badge } from './Badge';
+const logo = <div style={{ width: 120, height: 48, background: '#fff', border: '1px dashed #bf8208', display: 'grid', placeItems: 'center', fontSize: 11 }}>logo slot</div>;
+const meta: Meta<typeof Badge> = { title: 'Cards/Badge', component: Badge, parameters: { layout: 'padded' }, args: { eyebrow: 'WOW MOMENT', media: logo, message: 'InfoBeans Wins Transformation Partner Award APAC 2026' } };
+export default meta;
+type S = StoryObj<typeof Badge>;
+export const Award: S = {};
+export const AwardInactive: S = { args: { collapsed: true } };
+export const EventDate: S = { args: { eyebrow: 'SEPT 15–17 · SF', message: "Bring your toughest Salesforce and AI challenge. Meet us at DF'26" } };
+export const ClaudePartner: S = { args: { message: 'InfoBeans has achieved the Select partner tier in the Claude Partner Network Services Track.' } };
+export const EventInvite: S = { args: { eyebrow: undefined, message: 'Bring your toughest Salesforce and AI challenge to us', cta: 'Meet us at DF’26', meta: 'Sept 15-17, 2026 · San Francisco' } };

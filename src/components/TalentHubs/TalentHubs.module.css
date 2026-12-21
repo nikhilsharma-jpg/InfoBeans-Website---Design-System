@@ -1,0 +1,49 @@
+.root{container-type:inline-size;width:100%;background:var(--color-gray-dark);color:var(--color-gray-white);font-family:var(--font-family)}
+.inner{display:flex;flex-direction:column;gap:var(--space-32);padding:var(--space-48) var(--space-16)}
+.title{margin:0;font:var(--font-weight-light) 32px/38px var(--font-family)}
+.title em{display:block;font-style:normal;color:var(--color-red-brand)}
+.description{max-width:456px;margin:var(--space-16) 0 0;font:var(--font-weight-light) 14px/22px var(--font-family);color:var(--color-gray-light)}
+.table,.table tbody,.row,.city,.cell{display:block}
+.table{border-collapse:collapse;width:100%;text-align:left}
+.head{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.row{margin-bottom:var(--space-16);padding:var(--space-8) 18px;background:var(--color-gray-charcoal)}
+.city{display:flex;justify-content:space-between;align-items:center;padding:var(--space-12) 0;font:var(--font-weight-regular) 18px/24px var(--font-family);border-bottom:1px solid rgb(255 255 255 / .08)}
+.badge{padding:2px 8px;background:rgb(15 169 88 / .16);color:#abf5ce;font:var(--font-weight-medium) 10px/16px var(--font-family);text-transform:uppercase}
+.cell{display:flex;justify-content:space-between;align-items:center;gap:var(--space-12);padding:var(--space-12) 0}
+.cellLabel{display:flex;flex-direction:column;font:var(--font-weight-regular) 13px/18px var(--font-family)}
+.subtitle{display:block;font:var(--font-weight-light) 12px/18px var(--font-family);color:var(--color-gray-light)}
+.value{display:flex;align-items:center;gap:var(--space-8);font:var(--font-weight-regular) 12px/18px var(--font-family)}
+.value::before{content:'';width:6px;height:6px;border-radius:50%;background:#0fa958}
+.row[data-status=underway] .badge{background:rgb(236 181 71 / .16);color:var(--color-cream-base)}
+.row[data-status=planned] .badge{background:rgb(255 255 255 / .08);color:var(--color-gray-light)}
+.row[data-status=underway] .cell:first-of-type .value::before{background:var(--color-cream-base)}
+.row[data-status=planned] .cell:first-of-type .value::before{background:var(--color-gray-light)}
+@container (min-width:900px){
+.inner{display:grid;grid-template-columns:minmax(360px,1fr) minmax(0,957px);column-gap:var(--space-48);padding:115px 3.24% 204px 4.68%}
+.title{font:var(--font-weight-light) 48px/64px var(--font-family)}
+.description{font-size:18px;line-height:30px;margin-top:51px;color:#c8c8c8}
+.table{display:table;box-sizing:border-box;border-collapse:separate;border-spacing:0;align-self:start;margin-top:182px;padding:40px 24px;background:var(--color-gray-charcoal);clip-path:polygon(20px 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%,0 20px)}
+.head{display:table-header-group;position:static;width:auto;height:auto;clip-path:none}
+.table tbody{display:table-row-group}
+.row{display:table-row;background:none}
+.city,.cell{display:table-cell;padding:20px 12px 20px 0;border-bottom:1px solid var(--color-gray-charcoal);vertical-align:middle;font-size:16px}
+.head th{padding:0 12px var(--space-16) 0;border-bottom:.6px solid var(--color-gray-medium);vertical-align:bottom}
+.corner{font:var(--font-weight-medium) 12px/18px var(--font-family);letter-spacing:1.4px;text-transform:uppercase;color:var(--color-gray-light)}
+.column{display:block;font:var(--font-weight-medium) 15px/24px var(--font-family)}
+.head .subtitle{padding-top:4px;color:var(--color-gray-mist)}
+.badge,.cellLabel{display:none}
+.value{font-size:15px;line-height:24px;color:#c8c8c8}
+.value::before{display:none}
+.row .cell:first-of-type .value{color:var(--color-green-light);text-transform:uppercase}
+.row[data-status=underway] .cell:first-of-type .value{color:var(--color-cream-light)}
+.row[data-status=planned] .cell:first-of-type .value{color:var(--color-gray-light)}
+}
+@container (min-width:1400px){
+.table{table-layout:fixed}
+.city,.cell,.head th{padding-right:0}
+.head th:first-child{width:17.6%}
+.head th:nth-child(2),.head th:nth-child(3){width:29.37%}
+}
+@container (min-width:1660px){
+.title{white-space:nowrap}
+}

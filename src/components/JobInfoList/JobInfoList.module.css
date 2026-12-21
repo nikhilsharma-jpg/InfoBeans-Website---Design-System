@@ -1,0 +1,5 @@
+.root{box-sizing:border-box;width:390px;max-width:100%;margin:0;padding:var(--space-24) 20px;font-family:var(--font-family);color:var(--text-primary)}
+.item{padding:var(--space-16) 0 15px;border-bottom:1px solid var(--border-tertiary)}
+.item:last-child{padding-bottom:var(--space-16);border-bottom:0}
+.label{font:var(--font-weight-light) 14px/22px var(--font-family)}
+.value{margin:0;padding-top:var(--space-4);font:var(--font-weight-regular) 20px/28px var(--font-family)}

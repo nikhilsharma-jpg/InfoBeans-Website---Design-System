@@ -1,0 +1,6 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ConfidenceAccordion } from './ConfidenceAccordion';
+const meta: Meta<typeof ConfidenceAccordion> = { title: 'EnterpriseReadiness/ConfidenceAccordion', component: ConfidenceAccordion, args: { items: [{ title: 'Security & Compliance', description: 'We bring the policies, controls, certifications, access practices, and delivery discipline your security teams need before work can begin with confidence.' }, { title: 'Delivery Governance', description: 'We define ownership, decision points, documentation, review cycles, escalation paths, and delivery visibility so the engagement does not depend on informal follow-ups.' }, { title: 'Team Stability', description: 'The people involved in early conversations stay connected through delivery, with experienced teams, role clarity, and continuity from planning to handoff.' }, { title: 'Platform Maturity', description: 'We understand the realities of enterprise systems, including integrations, governance, maintainability, platform constraints, and long-term scalability.' }] }, parameters: { layout: 'fullscreen' } };
+export default meta;
+export const Default: StoryObj<typeof ConfidenceAccordion> = {};
+export const TeamStability: StoryObj<typeof ConfidenceAccordion> = { args: { defaultExpanded: 2 } };

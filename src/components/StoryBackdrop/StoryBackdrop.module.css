@@ -1,0 +1,3 @@
+.root{position:relative;isolation:isolate;overflow:hidden;background:var(--color-gray-darker);color:var(--color-gray-white)}
+.texture{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.texture>*{display:block;width:100%;height:100%;object-fit:cover}

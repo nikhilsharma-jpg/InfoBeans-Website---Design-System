@@ -1,0 +1,18 @@
+.root{position:relative;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;max-width:100%;overflow:hidden;color:var(--color-gray-white);text-decoration:none;font-family:var(--font-family);clip-path:polygon(12px 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%,0 12px)}
+.root:hover{text-decoration:none}
+.title,.name{position:relative;z-index:1}
+.large,.small{background:linear-gradient(160deg,var(--color-red-deep) 22%,#5a2032)}
+.large{width:208px;height:193px;padding:var(--space-24) var(--space-16)}
+.small{width:176px;height:163px;padding:var(--space-16) var(--space-12)}
+.large .title{font:var(--font-weight-regular) 17px/24px var(--font-family)}
+.small .title{font:var(--font-weight-regular) 14px/20px var(--font-family)}
+.large .name,.small .name{width:45%;font:var(--font-weight-light) 12px/18px var(--font-family)}
+.photo{position:absolute;right:0;bottom:0;display:block;width:60%;height:74%}
+.photo>*{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.wide{width:389px;min-height:134px;justify-content:center;gap:var(--space-8);padding:var(--space-24) 160px var(--space-24) var(--space-24);background:linear-gradient(90deg,var(--color-red-deep) 39%,rgb(124 34 53 / .37)) var(--color-gray-darker)}
+.wide .title{font:var(--font-weight-regular) 20px/28px var(--font-family)}
+.wide .name{font:var(--font-weight-light) 14px/22px var(--font-family);opacity:0;transition:opacity .2s ease}
+.wide:hover .name,.wide:focus-visible .name,.wide[data-force=hover] .name{opacity:1}
+.wide .photo{width:154px;height:100%}
+@media (hover:none){.wide .name{opacity:1}}
+.root:focus-visible{outline:2px solid var(--color-gray-white);outline-offset:-6px}

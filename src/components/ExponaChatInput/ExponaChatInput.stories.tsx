@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ExponaChatInput } from './ExponaChatInput';
+const long = 'We already have a number of internal processes in place across departments, but a lot of them still involve manual work, disconnected tools, follow-ups over email, and delays in getting things resolved. We are trying to understand where ServiceNow could realistically help us improve efficiency without completely disrupting what is already working.';
+const meta: Meta<typeof ExponaChatInput> = { title: 'Expona/ExponaChatInput', component: ExponaChatInput };
+export default meta;
+export const Default: StoryObj<typeof ExponaChatInput> = {};
+export const Filled: StoryObj<typeof ExponaChatInput> = { args: { defaultValue: 'Tell me about your ServiceNow capabilities' } };
+export const FilledLong: StoryObj<typeof ExponaChatInput> = { args: { defaultValue: long } };
+export const Dark: StoryObj<typeof ExponaChatInput> = { args: { theme: 'dark' } };
+export const DarkFilled: StoryObj<typeof ExponaChatInput> = { args: { theme: 'dark', defaultValue: 'Tell me about your ServiceNow capabilities' } };

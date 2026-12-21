@@ -1,0 +1,5 @@
+.root{display:flex;flex-direction:column;align-items:center;gap:var(--space-4);font-family:var(--font-family)}
+.label{font:var(--font-weight-medium) 12px/22px var(--font-family);letter-spacing:.1em;text-transform:uppercase;color:var(--text-primary)}
+.icons{display:flex;gap:var(--space-16)}
+.icon{text-decoration:none;display:flex;padding:0;border:0;background:none;cursor:pointer;color:var(--icons-secondary)}
+.icon:focus-visible{outline:2px solid var(--fills-primary);outline-offset:3px}

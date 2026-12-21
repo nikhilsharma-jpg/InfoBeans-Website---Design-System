@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { NavBar } from './NavBar';
+const items = ['Disciplines', 'Innovation', 'Insights', 'About'].map((label) => ({ label, href: '#' + label.toLowerCase() }));
+const meta: Meta<typeof NavBar> = { title: 'Navigation/NavBar', component: NavBar, parameters: { layout: 'fullscreen' }, args: { items, theme: 'light' }, argTypes: { theme: { control: 'inline-radio', options: ['light', 'dark', 'darker'] }, activeItem: { control: 'select', options: [undefined, ...items.map((i) => i.label)] } } };
+export default meta;
+type Story = StoryObj<typeof NavBar>;
+export const Light: Story = {};
+export const LightActive: Story = { args: { activeItem: 'Innovation' } };
+export const Dark: Story = { args: { theme: 'dark', activeItem: 'Insights' }, globals: { backgrounds: { value: 'dark' } } };
+export const Darker: Story = { args: { theme: 'darker' }, globals: { backgrounds: { value: 'dark' } } };

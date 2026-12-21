@@ -1,0 +1,3 @@
+.root{display:flex;gap:6px;box-sizing:border-box;width:390px;max-width:100%;padding:6px var(--space-16)}
+.root span{flex:1;height:3px;background:var(--color-gray-light);opacity:.4}
+.root span[data-active]{background:var(--color-gray-white);opacity:1}

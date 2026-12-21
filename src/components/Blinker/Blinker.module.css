@@ -1,0 +1,4 @@
+.root{display:inline-block;width:2px;height:1em;vertical-align:-.12em;background:currentColor;opacity:0}
+.root[data-active]{opacity:1;animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.root[data-active]{animation:none}}

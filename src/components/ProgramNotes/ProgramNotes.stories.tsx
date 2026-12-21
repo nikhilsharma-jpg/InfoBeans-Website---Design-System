@@ -1,0 +1,5 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { ProgramNotes } from './ProgramNotes';
+const meta: Meta<typeof ProgramNotes> = { title: 'Foundation/ProgramNotes', component: ProgramNotes, args: { title: 'Information Technology Excellence Program', accent: '(ITEP)', contact: <p>For more information,<br />call <b>Ayush Rajput</b> (Indore) at<br /><b>+91 8889551164</b> or email us at<br /><a href='mailto:foundation@infobeans.ai'>foundation@infobeans.ai</a></p>, notes: ['All these programs are free of charge and exclusively for the underprivileged sections of society. No fees are payable.', 'Most of these are on first come, first served basis; however, an entrance test/interview might be required in some cases', 'You should be age 15 or above', 'This is not to be expected as a road to a job at InfoBeans', 'Participants will only receive a certificate when their attendance is 80% or above'] }, parameters: { layout: 'fullscreen' } };
+export default meta;
+export const Default: StoryObj<typeof ProgramNotes> = {};

@@ -1,0 +1,16 @@
+.root{position:relative;display:inline-block;width:34px;height:34px;flex:none}
+.input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:1}
+.box{position:absolute;left:8px;top:8px;box-sizing:border-box;width:18px;height:18px;border:2px solid var(--text-secondary);color:var(--text-invert)}
+.box::before{content:'';position:absolute;left:-9px;top:-9px;width:32px;height:32px;border-radius:999px;background:var(--background-primary);z-index:-1;visibility:hidden}
+.root{isolation:isolate}
+.box svg{position:absolute;left:-5px;top:-5px;display:none}
+.input:hover+.box::before,.input:focus-visible+.box::before,.input[data-force]+.box::before{visibility:visible}
+.input:focus-visible+.box{outline:2px solid var(--fills-primary);outline-offset:4px}
+/* Keep the 2px border when filled so the icon and halo stay centred */
+.input:checked+.box,.input:indeterminate+.box{border-color:transparent;background:var(--fills-brand)}
+.input:checked:not(:indeterminate)+.box .check{display:block}
+.input:indeterminate+.box .indet{display:block}
+.input:disabled{cursor:not-allowed}
+.input:disabled+.box{border-color:var(--text-disabled)}
+.input:disabled:checked+.box,.input:disabled:indeterminate+.box{background:var(--text-disabled)}
+.input:disabled+.box::before{visibility:hidden}

@@ -1,0 +1,22 @@
+.root{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:var(--space-24);box-sizing:border-box;width:963px;max-width:100%;padding:32px 24px;background:var(--background-primary);color:var(--text-primary);font-family:var(--font-family);text-decoration:none}
+.info{display:flex;flex-direction:column;gap:12px}
+.title{font:var(--font-weight-medium) 24px/34px var(--font-family);letter-spacing:-.04em}
+.meta{font:var(--font-weight-light) 18px/30px var(--font-family)}
+.tags{display:flex;gap:var(--space-8)}
+.tag{padding:0 8px;background:var(--background-secondary);border:.5px solid var(--color-gray-medium);box-shadow:1px 1px 0 var(--color-red-peach);font:var(--font-weight-light) 14px/21px var(--font-family);text-transform:uppercase;color:var(--color-gray-medium)}
+.apply{display:flex;align-items:center;gap:var(--space-24);height:48px;padding:0 var(--space-24);font:var(--font-weight-medium) 16px/26px var(--font-family);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.root:not(.compact) .apply{position:relative;isolation:isolate;justify-content:center;box-sizing:border-box;min-width:160px}
+.compact{align-items:center;background:var(--background-secondary)}
+.compact .apply{justify-content:center;box-sizing:border-box;min-width:142px;background:var(--fills-brand);color:var(--text-invert);clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+/* Hover: Figma fills the card with a video; this is a still of it. */
+.root:not(.compact):hover,.root:not(.compact):focus-visible{background:url(../../assets/job-hover-bg.jpg) center/cover,#0a215f;color:var(--text-invert)}
+.root:not(.compact):hover .tag,.root:not(.compact):focus-visible .tag{background:var(--background-invert);color:var(--text-primary)}
+/* Figma hover button: cut top-left and bottom-right corners, with a solid 4px shadow of the same shape. */
+.root:not(.compact):hover .apply,.root:not(.compact):focus-visible .apply{color:var(--text-primary)}
+.root:not(.compact):hover .apply::before,.root:not(.compact):hover .apply::after,.root:not(.compact):focus-visible .apply::before,.root:not(.compact):focus-visible .apply::after{content:'';position:absolute;inset:0;z-index:-1;background:var(--color-red-peach);transform:translate(4px,4px);clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.root:not(.compact):hover .apply::after,.root:not(.compact):focus-visible .apply::after{background:var(--background-primary);transform:none}
+.root:focus-visible{outline:2px solid var(--color-gray-charcoal);outline-offset:2px}
+@media (max-width:640px){.root{flex-direction:column}}
+
+/* The global link hover underline must not apply to a whole-card link */
+.root:hover{text-decoration:none}

@@ -1,0 +1,8 @@
+.root{display:flex;flex-direction:column;align-items:flex-end;width:40px}
+.line{display:flex;align-items:center;justify-content:flex-end;width:100%;height:26px;padding:0;border:0;background:none}
+.line::after{content:'';width:22px;height:2px;background:var(--color-gray-light);transition:width .2s ease}
+button.line{cursor:pointer}
+button.line:hover::after{width:30px}
+.line[aria-current]::after{width:38px;background:var(--color-gray-white)}
+.line:focus-visible{outline:2px solid var(--color-gray-white)}
+@media (prefers-reduced-motion:reduce){.line::after{transition:none}}

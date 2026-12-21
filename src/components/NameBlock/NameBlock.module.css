@@ -1,0 +1,3 @@
+.root{color:var(--color-cream-mist);text-align:center;font-family:var(--font-family)}
+.name{margin:0;font:var(--font-weight-medium) 40px/56px var(--font-family)}
+.designation{margin:var(--space-8) 0 0;font:var(--font-weight-regular) 14px/22px var(--font-family);letter-spacing:.06em;text-transform:uppercase}

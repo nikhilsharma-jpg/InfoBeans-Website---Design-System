@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/react-vite';
+import { PracticeStack } from './PracticeStack';
+const meta: Meta<typeof PracticeStack> = { title: 'EnterpriseReadiness/PracticeStack', component: PracticeStack, args: { scrollStages: false, practices: [{ title: 'Design & Experience', description: 'Good design is not just about making interfaces easier to use. It is about understanding how people work.' }, { title: 'AI & Automation', description: 'AI is most useful when it removes real effort from the way people work.' }, { title: 'Engineering & Cloud', description: 'Reliable engineering and cloud foundations.' }, { title: 'Enterprise Platforms', description: 'Platforms like ServiceNow and Salesforce create value only when they fit the way teams actually operate.' }] }, parameters: { layout: 'fullscreen' } };
+export default meta;
+export const Overview: StoryObj<typeof PracticeStack> = {};
+export const DesignExperience: StoryObj<typeof PracticeStack> = { args: { defaultStage: 0 } };
+export const AiAutomation: StoryObj<typeof PracticeStack> = { args: { defaultStage: 1 } };
+export const EngineeringCloud: StoryObj<typeof PracticeStack> = { args: { defaultStage: 2 } };
+export const EnterprisePlatforms: StoryObj<typeof PracticeStack> = { args: { defaultStage: 3 } };
+export const Scroll: StoryObj<typeof PracticeStack> = { args: { scrollStages: true } };

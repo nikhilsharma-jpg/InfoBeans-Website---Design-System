@@ -1,0 +1,26 @@
+/* overflow:clip keeps sticky positioning working, unlike overflow:hidden */
+.root{container-type:inline-size;overflow:clip;width:100%;background:var(--color-gray-dark);color:var(--color-gray-dark);font-family:var(--font-family)}
+.inner{display:flex;flex-direction:column;gap:var(--space-40);padding:var(--space-64) 20px}
+.title{margin:0;color:var(--color-gray-white);font:var(--font-weight-light) 32px/40px var(--font-family);letter-spacing:-.04em}
+.title em{display:block;font-style:normal;color:var(--color-red-peach)}
+.stack{display:flex;flex-direction:column;gap:var(--space-16);margin:0;padding:0;list-style:none}
+.card{--n:20px;display:flex;flex-direction:column;justify-content:space-between;gap:var(--space-48);box-sizing:border-box;padding:var(--space-32) var(--space-24);background:color-mix(in srgb,var(--color-cream-light) var(--shade),#fffcf6);clip-path:polygon(var(--n) 0,100% 0,100% calc(100% - var(--n)),calc(100% - var(--n)) 100%,0 100%,0 var(--n))}
+.name{margin:0;font:var(--font-weight-extralight) 24px/40px var(--font-family)}
+.body{font:var(--font-weight-light) 16px/26px var(--font-family)}
+.body>:first-child{margin-top:0}
+.body>:last-child{margin-bottom:0}
+@container (min-width:900px){
+.inner{display:grid;grid-template-columns:minmax(0,551px) minmax(0,1fr);align-items:start;gap:var(--space-40);padding:var(--space-96) 5.5%}
+.title{position:sticky;top:40%;font:var(--font-weight-light) 48px/52px var(--font-family)}
+.stack{display:block}
+.card{position:sticky;top:calc(var(--space-48) + var(--i) * 75px);width:min(652px,100% - 188px);min-height:539px;margin:0 0 var(--space-48) calc(var(--i) * 47px);padding:var(--space-32) var(--space-48)}
+}
+@container (min-width:900px){
+.root[data-static] .inner{align-items:center}
+.root[data-static] .title{position:static}
+.root[data-static] .stack{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:793px}
+.root[data-static] .card{grid-area:1/1;position:relative;top:auto;width:auto;margin:calc(var(--i) * 75px) calc((var(--count) - 1 - var(--i)) * 47px) calc((var(--count) - 1 - var(--i)) * 75px) calc(var(--i) * 47px)}
+.root[data-static] .card[data-after]{opacity:0;pointer-events:none}
+.root[data-stack] .stack{max-width:652px}
+.root[data-stack] .card{z-index:calc(var(--count) - var(--i));margin:0}
+}

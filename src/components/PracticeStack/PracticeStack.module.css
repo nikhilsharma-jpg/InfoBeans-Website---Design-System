@@ -1,0 +1,34 @@
+.root{container-type:inline-size;background:var(--color-gray-dark);color:var(--color-gray-white);font-family:var(--font-family)}
+.inner{display:flex;flex-direction:column;gap:var(--space-48);box-sizing:border-box;max-width:1416px;margin:0 auto;padding:var(--space-64) 20px}
+.title{margin:0;font:var(--font-weight-light) 32px/44px var(--font-family)}
+.title span{color:var(--color-red-peach)}
+.stack{display:flex;flex-direction:column;margin:0;padding:0;list-style:none}
+.card{box-sizing:border-box;padding:var(--space-16) var(--space-24);background:var(--color-cream-mist);color:var(--text-primary);border-bottom:1px solid var(--color-gray-mist);min-width:0}
+.card[data-front]{background:var(--color-cream-light)}
+.card h3{margin:0;font:inherit}
+.name{width:100%;min-height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer;text-align:left;font:var(--font-weight-light) 22px/32px var(--font-family)}
+.name:focus-visible{outline:2px solid var(--fills-primary);outline-offset:2px}
+.description{font:var(--font-weight-light) 16px/28px var(--font-family)}
+.description[hidden]{display:none}
+@container (min-width:900px){
+  .inner{flex-direction:row;align-items:center;justify-content:space-between;max-width:1636px;padding:var(--space-112) var(--space-80)}
+  .title{font-size:min(48px,3.4cqw);line-height:1.1;white-space:nowrap}
+  .stack{display:grid;width:min(793px,60%);grid-template-columns:minmax(0,1fr)}
+  .card{grid-area:1/1;display:flex;flex-direction:column;justify-content:space-between;gap:var(--space-32);min-height:531px;margin:calc(var(--i) * 75px) calc((var(--n) - 1 - var(--i)) * 47px) calc((var(--n) - 1 - var(--i)) * 75px) calc(var(--i) * 47px);padding:var(--space-24) min(var(--space-56),4cqw) var(--space-64);border-bottom:0;clip-path:polygon(47px 0,100% 0,100% calc(100% - 36px),calc(100% - 47px) 100%,0 100%,0 36px);transition:opacity .4s,transform .4s}
+  .name{font:var(--font-weight-extralight) 24px/40px var(--font-family)}
+  .description{line-height:26px}
+  /* The two shades without a token are not variables in Figma either. */
+  .card[data-depth='1']{background:#fff4e1}
+  .card[data-depth='2']{background:var(--color-cream-mist)}
+  .card[data-depth='3']{background:#fffcf6}
+  .card[data-after]{opacity:0;transform:translateY(160px);pointer-events:none}
+}
+/* Pinned stages need room: wide and reasonably tall screens only. */
+@media (min-height:700px){
+  @container (min-width:900px){
+    .root[data-scroll] .inner{position:sticky;top:0;min-height:100vh;box-sizing:border-box;padding-block:var(--space-32)}
+    .root[data-scroll] .card{min-height:clamp(380px,calc(100vh - (var(--n) - 1) * 75px - 64px),531px)}
+    .root[data-scroll] .runway{height:calc(var(--n) * 50vh)}
+  }
+}
+@media (prefers-reduced-motion:reduce){.card{transition:none!important}}

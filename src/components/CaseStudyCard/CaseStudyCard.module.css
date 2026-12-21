@@ -1,0 +1,68 @@
+.root{container-type:inline-size;position:relative;isolation:isolate;box-sizing:border-box;width:1240px;max-width:100%;min-height:457px;display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(135deg,#1b41a1,#7d368d,#d94a83);color:var(--color-gray-white);font-family:var(--font-family)}
+.image{position:absolute;inset:0;z-index:-2}
+.image>*{width:100%;height:100%;object-fit:cover}
+.root::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgb(10 33 95 / .85),rgb(10 33 95 / .1) 70%)}
+.front{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:var(--space-32);padding:var(--space-32) var(--space-24) 80px}
+.front[hidden],.impacts[hidden]{display:none}
+.client{margin:0;font:var(--font-weight-light) 14px/22px var(--font-family);letter-spacing:.05em;text-transform:uppercase}
+.info{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-16)}
+.tags{display:flex;flex-wrap:wrap;gap:var(--space-8);margin:0;padding:0;list-style:none}
+.tag{padding:2px 10px;background:rgb(255 255 255 / .2);font:var(--font-weight-regular) 12px/18px var(--font-family)}
+.title{max-width:664px;margin:0;font:var(--font-weight-medium) 24px/34px var(--font-family);letter-spacing:-.02em}
+.story{text-decoration:none;display:inline-flex;align-items:center;gap:var(--space-16);color:inherit;font:var(--font-weight-medium) 15px/25px var(--font-family);text-transform:uppercase}
+.story span{text-decoration:underline;text-underline-offset:4px}
+.story:hover{text-decoration:none}
+.impacts{flex:1;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:var(--space-32);padding:var(--space-48) var(--space-24) 80px;background:linear-gradient(110deg,#f16f58,#b5418b 45%,#462f82)}
+.heading{margin:0 0 var(--space-16);font:var(--font-weight-semibold) 24px/30px var(--font-family)}
+.body{font:var(--font-weight-light) 16px/22px var(--font-family)}
+.body>:first-child{margin-top:0}
+.toggle{position:absolute;right:0;bottom:20px;min-width:48px;height:48px;padding:0 var(--space-24);border:0;background:#f16f58;color:var(--color-gray-white);cursor:pointer;font:var(--font-weight-medium) 15px/25px var(--font-family);text-transform:uppercase}
+.root[data-open] .toggle{top:var(--space-12);right:var(--space-12);bottom:auto;padding:0;background:none}
+/* Figma "Case Study Card / Mobile": "Key impacts" is 134x38, 12px in from the corner. */
+.root:not(.large):not([data-open]) .toggle{right:var(--space-12);bottom:var(--space-12);min-width:134px;height:38px;padding:0 var(--space-16);font:var(--font-weight-regular) 14px/22px var(--font-family);letter-spacing:.05em}
+.toggle:focus-visible,.story:focus-visible{outline:2px solid var(--color-gray-white);outline-offset:-4px}
+.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (min-width:700px){
+.front{padding:var(--space-40)}
+.title{font-size:38px;line-height:53px}
+.impacts{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto 1fr;padding:var(--space-56) var(--space-40) 80px}
+/* Figma "Homepage / Case Studies", expanded: What and Why stack on the left, How runs down the right, story link in the bottom right corner. */
+.impacts>div:nth-of-type(2):nth-last-of-type(2){grid-column:2;grid-row:1 / span 2}
+.impacts .story{position:absolute;right:var(--space-24);bottom:var(--space-24);min-height:48px;gap:var(--space-24);font-size:16px;line-height:26px}
+/* Figma "Case Study Cards": story link and "Key impacts" share a bottom line, 32px up and 40px in. */
+.root:not(.large) .front{padding:var(--space-32) var(--space-40)}
+.root:not(.large) .info{gap:var(--space-8)}
+.root:not(.large) .info .story{min-height:48px;margin-top:var(--space-16);gap:var(--space-24);font-size:16px;line-height:26px}
+.root:not(.large):not([data-open]) .toggle{right:var(--space-40);bottom:var(--space-32);width:142px;height:50px;padding:0;font:var(--font-weight-medium) 16px/26px var(--font-family);letter-spacing:0}
+}
+
+.large{width:100%;max-width:1300px;min-height:540px;clip-path:none}
+.large .client{align-self:flex-start;padding:var(--space-8) var(--space-12);background:var(--color-gray-white);color:var(--color-gray-charcoal);letter-spacing:0;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.large .title{order:-1;font-weight:var(--font-weight-semibold)}
+.wide{display:none}
+@container (min-width:700px){
+.large .narrow{display:none}
+.large .wide{display:inline}
+.large:not([data-open]) .toggle{top:0;bottom:0;height:auto;min-width:24px;width:24px;padding:0;writing-mode:vertical-rl;transform:rotate(180deg);font-size:13px;text-transform:none}
+.large[data-open] .front{display:none}
+}
+@container (min-width:900px){
+.large[data-open] .front{display:flex;position:absolute;top:0;bottom:0;left:0;width:286px;box-sizing:border-box;padding:var(--space-40) var(--space-32)}
+.large[data-open] .title{font-size:20px;line-height:24px;font-weight:var(--font-weight-medium)}
+.large[data-open] .tags{flex-direction:column;align-items:flex-start}
+.large[data-open] .impacts{margin-left:286px}
+}
+
+@container (min-width:700px){.large:not([data-open]) .toggle{text-orientation:sideways}}
+.logo{align-self:flex-start;display:flex;max-width:180px;max-height:48px}
+.logo>*{max-width:100%;max-height:100%}
+.impacts[data-tone='2']{background:linear-gradient(170deg,#f16f58,#b5418b 50%,#462f82)}
+.impacts[data-tone='3']{background:linear-gradient(135deg,#462f82,#b5418b 55%,#f16f58)}
+.impacts[data-tone='4']{background:linear-gradient(45deg,#f16f58,#b5418b 55%,#7d368d)}
+.deck{position:relative;width:1240px;max-width:100%;padding-bottom:28px}
+.deck[data-count='3']{padding-bottom:54px}
+.layer{position:absolute;top:58px;right:2.5%;bottom:0;left:2.4%;overflow:hidden;background:linear-gradient(135deg,#1b41a1,#7d368d,#d94a83);opacity:.6}
+.layer>*{width:100%;height:100%;object-fit:cover}
+.layer::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgb(10 33 95 / .85),rgb(10 33 95 / .1) 70%)}
+.deck[data-count='3'] .layer{bottom:26px}
+.deck[data-count='3'] .far{top:116px;right:5%;bottom:0;left:5%;opacity:.4}
